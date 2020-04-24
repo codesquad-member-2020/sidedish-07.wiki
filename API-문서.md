@@ -1,7 +1,14 @@
-## API 서버 주소
+# API 서버 주소
 http://15.165.190.16
 
+<summary>
+
 ## 메뉴별 데이터 요청 API
+
+</summary>
+
+<details markdown="1">
+
 ### GET `/products/{menu}`
 
 ### 필요한 데이터
@@ -60,8 +67,16 @@ http://15.165.190.16
     "content": "API URL 오류"
 }
 ```
+</details>
+
+<summary>
 
 ## 상세 페이지 데이터 요청 API
+
+</summary>
+
+<details markdown="2">
+
 ### GET `/products/detail/{hash}`
 
 ### 필요한 데이터
@@ -116,3 +131,4 @@ http://15.165.190.16
     "content": "존재하지 않는 상품입니다."
 }
 ```
+</details>
